@@ -1,0 +1,549 @@
+/* Compact Strategy Styles */
+
+.strategy-container {
+  width: 100%;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 48px 18px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.strategy-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  padding: 28px;
+  animation: slideInUp 0.7s ease-out;
+}
+
+.strategy-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.card {
+  background: transparent;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.card-title,
+.main-title,
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0 0 8px 0;
+  line-height: 1.25;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card-sub,
+.subtitle {
+  font-size: 0.95rem;
+  color: #4a5568;
+  line-height: 1.45;
+  margin: 0 0 10px 0;
+  font-weight: 500;
+}
+
+.compact-heading {
+  font-size: 1rem;
+  color: #2d3748;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.compact-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.compact-list li {
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+  color: #4a5568;
+  padding: 10px 12px;
+  background: #fbfdff;
+  border-left: 4px solid rgba(229, 62, 62, 0.85);
+  border-radius: 6px;
+  transition: all 0.18s ease;
+}
+
+.compact-list li:hover {
+  background: #f3f6fb;
+  transform: translateX(4px);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.04);
+}
+
+.problem-icon {
+  color: #e53e3e;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-right: 10px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+}
+
+.inline-banner {
+  padding: 14px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.04);
+  margin-top: 12px;
+}
+
+.key-message.inline-banner {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.key-message .emphasis {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.closing-message.inline-banner {
+  background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+  color: white;
+}
+
+.closing-text {
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.philosophy {
+  background: #f7fafc;
+  padding: 14px;
+  border-radius: 10px;
+  margin: 12px 0;
+  border-left: 6px solid #667eea;
+}
+
+.philosophy-text {
+  font-size: 0.95rem;
+  color: #2d3748;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.features-list li {
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+  color: #2d3748;
+  padding: 10px 12px;
+  background: linear-gradient(135deg, #fbfdff 0%, #f3f6fb 100%);
+  border-left: 4px solid #48bb78;
+  border-radius: 6px;
+  transition: all 0.18s ease;
+  font-weight: 500;
+}
+
+.features-list li:hover {
+  transform: translateX(4px);
+  box-shadow: 0 3px 8px rgba(72, 187, 120, 0.06);
+}
+
+.checkmark {
+  color: #48bb78;
+  font-size: 1rem;
+  font-weight: 800;
+  margin-right: 10px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .strategy-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .strategy-inner {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .strategy-container {
+    padding: 20px 10px;
+  }
+
+  .card-title,
+  .section-title {
+    font-size: 1.05rem;
+  }
+
+  .card-sub {
+    font-size: 0.95rem;
+  }
+}
+/* Strategy Page Styles */
+
+.strategy-container {
+  width: 100%;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 80px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.strategy-container > div {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  animation: slideInUp 0.8s ease-out;
+}
+
+.strategy-container > div > section {
+  padding: 80px 60px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.strategy-container > div > section:last-child {
+  border-bottom: none;
+}
+
+/* Section Styling */
+.section-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Main Card Container */
+.strategy-container > section {
+  display: contents;
+}
+
+/* Why Generic Lending Fails Section */
+.why-fails-section {
+  grid-column: 1 / -1;
+}
+
+.main-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0 0 30px 0;
+  line-height: 1.2;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  color: #4a5568;
+  line-height: 1.8;
+  margin-bottom: 50px;
+  font-weight: 500;
+}
+
+/* Problems Grid */
+.problems-grid {
+  margin: 50px 0;
+}
+
+.problems-heading {
+  font-size: 1.4rem;
+  color: #2d3748;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.problems-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.problems-list li {
+  display: flex;
+  align-items: flex-start;
+  font-size: 1.1rem;
+  color: #4a5568;
+  padding: 20px;
+  background: #f7fafc;
+  border-left: 4px solid #e53e3e;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.problems-list li:hover {
+  background: #edf2f7;
+  transform: translateX(8px);
+  box-shadow: 0 4px 12px rgba(229, 62, 62, 0.1);
+}
+
+.problem-icon {
+  color: #e53e3e;
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-right: 15px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+/* Key Message */
+.key-message {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 60px;
+  border-radius: 15px;
+  margin: 60px 0;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+}
+
+.key-message .emphasis {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin: 15px 0;
+  line-height: 1.4;
+}
+
+/* What Makes NextGen JC Different Section */
+.what-different-section {
+  grid-column: 1 / -1;
+}
+
+.section-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0 0 40px 0;
+  line-height: 1.2;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Philosophy Section */
+.philosophy {
+  background: #f7fafc;
+  padding: 40px;
+  border-radius: 12px;
+  margin: 40px 0;
+  border-left: 6px solid #667eea;
+}
+
+.philosophy-text {
+  font-size: 1.3rem;
+  color: #2d3748;
+  font-weight: 600;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* How We Do It Section */
+.how-we-do-it {
+  margin: 60px 0;
+}
+
+.subsection-title {
+  font-size: 1.5rem;
+  color: #2d3748;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+/* Removed old centered card styles to allow full-width layout */
+
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.features-list li {
+  display: flex;
+  align-items: center;
+  font-size: 1.1rem;
+  color: #2d3748;
+  padding: 20px;
+  background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+  border-left: 4px solid #48bb78;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.features-list li:hover {
+  background: linear-gradient(135deg, #edf2f7 0%, #e2e8f0 100%);
+  transform: translateX(8px);
+  box-shadow: 0 4px 12px rgba(72, 187, 120, 0.1);
+}
+
+.checkmark {
+  color: #48bb78;
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-right: 15px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+/* Closing Message */
+.closing-message {
+  background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+  color: white;
+  padding: 60px;
+  border-radius: 15px;
+  margin-top: 60px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(72, 187, 120, 0.2);
+}
+
+.closing-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Animations */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .strategy-container {
+    padding: 40px 15px;
+  }
+
+  .why-fails-section,
+  .what-different-section {
+    padding: 40px 25px;
+    margin-bottom: 40px;
+  }
+
+  .main-title,
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .subtitle,
+  .philosophy-text {
+    font-size: 1.1rem;
+  }
+
+  .key-message,
+  .closing-message {
+    padding: 40px 25px;
+  }
+
+  .key-message .emphasis {
+    font-size: 1.6rem;
+  }
+
+  .problems-list li,
+  .features-list li {
+    padding: 15px;
+    font-size: 1rem;
+  }
+
+  .problem-icon,
+  .checkmark {
+    width: 20px;
+    height: 20px;
+    font-size: 1.2rem;
+    margin-right: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .strategy-container {
+    padding: 30px 10px;
+  }
+
+  .why-fails-section,
+  .what-different-section {
+    padding: 30px 15px;
+  }
+
+  .main-title,
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .key-message .emphasis {
+    font-size: 1.3rem;
+  }
+
+  .problems-list li,
+  .features-list li {
+    padding: 12px;
+  }
+}

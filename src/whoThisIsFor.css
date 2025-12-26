@@ -1,0 +1,145 @@
+.who-this-is-for {
+  width: 100%;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #f8fafb 0%, #f1f5f9 100%);
+  min-height: 100vh;
+}
+
+.wtif-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header Section */
+.wtif-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.wtif-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 15px;
+  letter-spacing: -1px;
+}
+
+.wtif-subtitle {
+  font-size: 1.25rem;
+  color: #0f62fe;
+  font-weight: 600;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.wtif-description {
+  font-size: 1.1rem;
+  color: #4a5568;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Profession Tiles Grid */
+.professions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.profession-tile {
+  background: white;
+  border-radius: 12px;
+  padding: 35px 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border-left: 4px solid #0f62fe;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.profession-tile:hover {
+  box-shadow: 0 12px 24px rgba(15, 98, 254, 0.15);
+  transform: translateY(-8px);
+  border-left-color: #0353e9;
+}
+
+.tile-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.tile-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.tile-description {
+  font-size: 0.95rem;
+  color: #64748b;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .who-this-is-for {
+    padding: 40px 15px;
+  }
+
+  .wtif-title {
+    font-size: 2rem;
+  }
+
+  .wtif-subtitle {
+    font-size: 1rem;
+  }
+
+  .wtif-description {
+    font-size: 1rem;
+  }
+
+  .professions-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .profession-tile {
+    padding: 25px 20px;
+  }
+
+  .tile-icon {
+    font-size: 2.5rem;
+  }
+
+  .tile-title {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .wtif-title {
+    font-size: 1.75rem;
+  }
+
+  .tile-icon {
+    font-size: 2rem;
+  }
+
+  .tile-title {
+    font-size: 1rem;
+  }
+
+  .tile-description {
+    font-size: 0.9rem;
+  }
+}

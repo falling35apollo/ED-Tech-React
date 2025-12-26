@@ -1,0 +1,95 @@
+/* ==============================
+   HERO SECTION
+============================== */
+
+/* BASE GRADIENT */
+.hero-animated {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    #031029 0%,
+    #07243f 35%,
+    #0b3a60 65%,
+    #031029 100%
+  );
+  background-size: 400% 400%;
+  color: white;
+}
+
+/* ==============================
+   SLANTED BLUE RAYS
+============================== */
+.hero-rays {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: linear-gradient(
+    45deg,
+    rgba(0, 120, 255, 0.3) 0%,
+    rgba(0, 130, 255, 0.5) 50.4%,  /* start of bright streak */
+    rgba(0, 130, 255, 0.5) 50.5%,  /* end of bright streak */
+    rgba(0, 120, 255, 0.3) 100%
+  );
+  transform: skewY(-20deg);
+  filter: blur(60px) saturate(150%);
+  animation: moveRays 20s ease-in-out infinite alternate;
+}
+
+@keyframes moveRays {
+  0% { transform: translateY(-50%) skewY(-20deg); }
+  50% { transform: translateY(0) skewY(-20deg); }
+  100% { transform: translateY(-50%) skewY(-20deg); }
+}
+
+/* ==============================
+   FLOATING BLOBS
+============================== */
+.hero-animated::before,
+.hero-animated::after {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  pointer-events: none;
+  mix-blend-mode: overlay;
+  filter: blur(80px) saturate(120%);
+  opacity: 0.15;
+}
+
+.hero-animated::before {
+  background-image:
+    radial-gradient(circle at 20% 25%, rgba(20,80,140,0.18), transparent 20%),
+    radial-gradient(circle at 85% 70%, rgba(10,40,80,0.12), transparent 25%);
+  animation: slowDrift1 60s linear infinite alternate;
+}
+
+.hero-animated::after {
+  background-image:
+    radial-gradient(circle at 70% 20%, rgba(60,120,200,0.15), transparent 15%),
+    radial-gradient(circle at 30% 80%, rgba(20,60,120,0.12), transparent 18%);
+  animation: slowDrift2 80s linear infinite alternate;
+}
+
+@keyframes slowDrift1 {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-10px, -10px) scale(1.02); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+@keyframes slowDrift2 {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(12px, 8px) scale(1.015); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+
+/* ==============================
+   SUBTLE NOISE TEXTURE
+============================== */
+.hero-noise {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.6' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  z-index: 1;
+}
